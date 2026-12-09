@@ -6,7 +6,7 @@ services:
     environment:
       POSTGRES_DB: formulario_pli
       POSTGRES_USER: formulario_pli
-      POSTGRES_PASSWORD: ${FORM_DB_PASSWORD}
+      POSTGRES_PASSWORD: ${FORM_DB_PASSWORD:?Defina FORM_DB_PASSWORD para o deploy na AWS}
       TZ: America/Sao_Paulo
     volumes:
       - formulario_db_data:/var/lib/postgresql/data
@@ -29,7 +29,7 @@ services:
       db:
         condition: service_healthy
     environment:
-      DATABASE_URL: postgresql://formulario_pli:${FORM_DB_PASSWORD}@db:5432/formulario_pli
+      DATABASE_URL: postgresql://formulario_pli:${FORM_DB_PASSWORD:?Defina FORM_DB_PASSWORD para o deploy na AWS}@db:5432/formulario_pli
       SCHEMA_NAME: formulario_embarcadores
       POSTGRES_SSLMODE: disable
       ALLOWED_ORIGINS: https://56.125.163.194
