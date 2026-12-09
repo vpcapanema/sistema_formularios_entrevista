@@ -13,7 +13,7 @@
 - ✅ Retorna: `{"success":true,"data":[...]}`
 
 ### Frontend (GitHub Pages)
-- ✅ `core-api.js` aponta para: `https://formulario-entrevista-embarcadores.onrender.com`
+- ✅ `core-api.js` aponta para: `https://56.125.163.194/sigma-apps/formulario-embarcadores`
 - ✅ `page-respostas.js` usa: `response.data`
 - ⚠️ **Possível cache do navegador**
 
@@ -130,7 +130,7 @@ ALLOWED_ORIGINS=http://localhost:5500,http://127.0.0.1:5500,https://vpcapanema.g
 5. Clique em **Respostas** na navbar
 6. **Deve aparecer:**
    ```
-   Request URL: https://formulario-entrevista-embarcadores.onrender.com/api/pesquisas/listar
+   Request URL: https://56.125.163.194/sigma-apps/formulario-embarcadores/api/pesquisas/listar
    Status: 200 OK
    ```
 
@@ -143,12 +143,12 @@ ALLOWED_ORIGINS=http://localhost:5500,http://127.0.0.1:5500,https://vpcapanema.g
    ```
 4. **Deve retornar:**
    ```
-   "https://formulario-entrevista-embarcadores.onrender.com"
+   "https://56.125.163.194/sigma-apps/formulario-embarcadores"
    ```
 
 ### Teste 3: API Direta
 1. Abra nova aba
-2. Cole: `https://formulario-entrevista-embarcadores.onrender.com/api/pesquisas/listar`
+2. Cole: `https://56.125.163.194/sigma-apps/formulario-embarcadores/api/pesquisas/listar`
 3. **Deve mostrar JSON:**
    ```json
    {

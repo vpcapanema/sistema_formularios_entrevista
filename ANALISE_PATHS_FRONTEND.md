@@ -4,7 +4,7 @@
 
 ### 1. **core-api.js** - ✅ CORRETO
 - **BASE_URL**: Auto-detecta ambiente
-  - GitHub Pages → `https://formulario-entrevista-embarcadores.onrender.com`
+  - GitHub Pages → `https://56.125.163.194/sigma-apps/formulario-embarcadores`
   - Localhost → `http://localhost:8000`
 - **Endpoints API** (absolutos - correto, vão para backend):
   - `/health`

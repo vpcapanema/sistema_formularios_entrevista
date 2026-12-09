@@ -4,7 +4,7 @@ const https = require('https');
  * Teste detalhado do endpoint POST /api/submit-form
  */
 
-const API_BASE = 'https://formulario-entrevista-embarcadores.onrender.com';
+const API_BASE = 'https://56.125.163.194/sigma-apps/formulario-embarcadores';
 
 console.log('🧪 TESTANDO POST /api/submit-form\n');
 

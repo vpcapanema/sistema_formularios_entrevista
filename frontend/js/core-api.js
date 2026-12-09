@@ -24,20 +24,18 @@ const CoreAPI = {
     // ============================================================
     
     get BASE_URL() {
-        // Auto-detecção: produção (GitHub Pages/Render) ou desenvolvimento (localhost)
-        const hostname = window.location.hostname;
-        const awsPrefix = '/sigma-apps/formulario-embarcadores';
-
-        if (window.location.pathname.startsWith(awsPrefix)) {
-            return `${window.location.origin}${awsPrefix}`;
+        const { origin, hostname, pathname, protocol } = window.location;
+        const prefix = '/sigma-apps/formulario-embarcadores';
+        if (pathname === prefix || pathname.startsWith(prefix + '/')) {
+            return origin + prefix;
         }
-        
-        if (hostname.includes('github.io') || hostname.includes('onrender.com')) {
-            // ✅ URL do backend em produção (Render.com)
-            return 'https://formulario-entrevista-embarcadores.onrender.com';
+        if (hostname.endsWith('.github.io')) {
+            return 'https://56.125.163.194' + prefix;
         }
-        
-        return 'http://localhost:8010'; // FastAPI porta 8010
+        if (protocol === 'file:' || ((hostname === 'localhost' || hostname === '127.0.0.1') && pathname.startsWith('/frontend/'))) {
+            return 'http://localhost:8010';
+        }
+        return origin;
     },
     
     // ============================================================

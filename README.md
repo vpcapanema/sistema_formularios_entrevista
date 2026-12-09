@@ -127,3 +127,15 @@ Sistema desenvolvido para SEMIL-SP / BID - Plano de Logística e Investimentos 2
 ---
 
 **Última atualização**: 06/11/2025
+
+## Publicação na VM AWS da Concremat
+
+A aplicação usa `docker-compose.aws.yml` com PostgreSQL persistente e o Nginx de produção usa `deploy/nginx-formulario-subpath.conf`. No checkout da VM, execute:
+
+```sh
+git pull --ff-only origin main
+bash deploy/deploy-aws.sh
+```
+
+Mantenha `FORM_DB_PASSWORD` apenas na configuração da VM. Confirme a rota pública e seu `/health` após a atualização.
+[Formulário de Entrevista com Embarcadores](https://56.125.163.194/sigma-apps/formulario-embarcadores)

@@ -94,7 +94,7 @@ mostrarFeedback(MENSAGENS_FEEDBACK.sucesso.salvamento.corpo(nomeEmpresa, nomeArq
 ```javascript
 // api-client.js detecta automaticamente desenvolvimento vs produção
 const API_CONFIG = {
-    PRODUCTION_URL: 'https://sua-api.onrender.com', // Atualizar após deploy
+    PRODUCTION_URL: 'https://56.125.163.194/sigma-apps/formulario-embarcadores', // Atualizar após deploy
     DEVELOPMENT_URL: 'http://localhost:3000',
     get BASE_URL() {
         return window.location.hostname.includes('github.io') 
@@ -231,13 +231,13 @@ catch (error) {
 
 ## Deploy (Ordem Crítica)
 
-1. **Backend primeiro**: Deploy no Render/Railway/Heroku
+1. **Backend primeiro**: Deploy na VM AWS da Concremat
    - Configurar vars: `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER`, `PGPASSWORD`, `ALLOWED_ORIGINS`
-   - Obter URL: `https://pli2050-api.onrender.com`
+   - Obter URL: `https://56.125.163.194/sigma-apps/formulario-embarcadores`
 
 2. **Atualizar frontend**: Editar `api-client.js`
    ```javascript
-   PRODUCTION_URL: 'https://pli2050-api.onrender.com', // URL real do passo 1
+   PRODUCTION_URL: 'https://56.125.163.194/sigma-apps/formulario-embarcadores', // URL real do passo 1
    ```
 
 3. **Deploy frontend**: Push para GitHub → GitHub Pages

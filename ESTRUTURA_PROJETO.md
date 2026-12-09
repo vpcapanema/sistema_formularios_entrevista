@@ -188,7 +188,7 @@ SISTEMA_FORMULARIOS_ENTREVISTA/
 ├── CONSTRUIR-DOCKER.ps1
 ├── demo-validacao.html
 ├── DEPLOY_RAILWAY.md
-├── DEPLOY_RENDER_RAPIDO.md
+├── README.md
 ├── DEPLOY-AWS.ps1
 ├── DEPLOY-EC2-FREETIER.ps1
 ├── DIAGNOSTICO.ps1
@@ -207,7 +207,7 @@ SISTEMA_FORMULARIOS_ENTREVISTA/
 ├── railway.json
 ├── README-RAPIDO.md
 ├── RELATORIO_CAMPOS_OUTRO.md
-├── render.yaml
+├── docker-compose.aws.yml
 ├── SISTEMA_FORMULARIOS_ENTREVISTA.code-workspace
 └── STATUS_SISTEMA.md
 

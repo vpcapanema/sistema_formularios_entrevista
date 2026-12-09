@@ -5,7 +5,7 @@ const http = require('http');
  * Valida cada endpoint da API e seu comportamento
  */
 
-const API_BASE = 'https://formulario-entrevista-embarcadores.onrender.com';
+const API_BASE = 'https://56.125.163.194/sigma-apps/formulario-embarcadores';
 
 console.log('🧪 TESTANDO ENDPOINTS REAIS DA API\n');
 console.log(`📍 Base URL: ${API_BASE}\n`);
