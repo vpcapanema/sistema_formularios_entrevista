@@ -88,4 +88,7 @@ Write-Host "   🔄 Reload: Desabilitado" -ForegroundColor White
 Write-Host "   📝 Log Level: Debug" -ForegroundColor White
 Write-Host ""
 
-python -m uvicorn main:app --host 0.0.0.0 --port 8000 --log-level debug
+# Usa o .venv do backend quando existir; senao, o python do PATH
+$Py = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
+if (-not (Test-Path $Py)) { $Py = "python" }
+& $Py -m uvicorn main:app --host 0.0.0.0 --port 8000 --log-level debug

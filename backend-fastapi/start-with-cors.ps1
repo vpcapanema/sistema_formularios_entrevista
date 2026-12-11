@@ -37,4 +37,7 @@ Set-Location -Path $PSScriptRoot
 
 # Iniciar servidor
 Write-Host "🔥 Iniciando Uvicorn..." -ForegroundColor Cyan
-python -m uvicorn main:app --host 0.0.0.0 --port 8000
+# Usa o .venv do backend quando existir; senao, o python do PATH
+$Py = Join-Path $PSScriptRoot ".venv\Scripts\python.exe"
+if (-not (Test-Path $Py)) { $Py = "python" }
+& $Py -m uvicorn main:app --host 0.0.0.0 --port 8000
